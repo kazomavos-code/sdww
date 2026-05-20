@@ -1,0 +1,6 @@
+server.js
+*.log
+node_modules
+index.html
+styles.css
+app.js
